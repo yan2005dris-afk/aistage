@@ -1,0 +1,13 @@
+{
+  "name": "aistage",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:server": "bun --filter @aistage/server dev",
+    "dev:web": "bun --filter @aistage/web dev",
+    "typecheck": "bun --filter '*' typecheck"
+  }
+}
